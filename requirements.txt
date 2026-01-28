@@ -1,0 +1,12 @@
+playwright
+pandas
+requests
+beautifulsoup4
+lxml
+fastapi
+uvicorn
+openpyxl
+
+streamlit
+yfinance
+plotly
