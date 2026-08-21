@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,38 +9,27 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/static/style.css">
 </head>
-
 <body>
     <div class="container">
         <header>
             <h1>ETF Dashboard</h1>
             <p class="subtitle">Real-time Japanese ETF Metadata</p>
             <div class="header-actions">
-                <a href="/api/export" class="btn-export" download>
-                    Export to Excel
-                </a>
+                <button id="refresh-btn" class="btn-refresh">Refresh Data</button>
+                <a href="/api/export" class="btn-export" download>Export to Excel</a>
             </div>
         </header>
-
+        
         <main>
-            <div class="table-container">
-                <table id="etf-table">
-                    <thead>
-                        <tr>
-                            <th>Ticker</th>
-                            <th>Name</th>
-                            <th>AUM</th>
-                            <th>Currency</th>
-                        </tr>
-                    </thead>
-                    <tbody id="etf-table-body">
-                        <!-- Rows will be inserted here -->
-                    </tbody>
-                </table>
+            <div id="category-tabs" class="category-tabs">
+                <!-- Tabs will be generated here -->
+            </div>
+            
+            <div id="content-area">
+                <!-- Tables will be generated here -->
             </div>
         </main>
     </div>
     <script src="/static/script.js"></script>
 </body>
-
 </html>

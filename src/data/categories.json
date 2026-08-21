@@ -1,0 +1,125 @@
+[
+    {
+        "category": "日本株（テーマ別）",
+        "etfs": [
+            {
+                "ticker": "1477",
+                "index_name": "MSCI 日本株最小分散指数（配当込み）"
+            },
+            {
+                "ticker": "1478",
+                "index_name": "MSCI ジャパン高配当利回り指数（配当込み）"
+            },
+            {
+                "ticker": "1399",
+                "index_name": "MSCIジャパンIMIカスタム高流動性高利回り低ボラティリティ指数"
+            },
+            {
+                "ticker": "1479",
+                "index_name": "MSCI日本株人材設備投資指数（配当込み）"
+            },
+            {
+                "ticker": "1652",
+                "index_name": "MSCI日本株女性活躍指数 （配当込み）"
+            },
+            {
+                "ticker": "2518",
+                "index_name": "MSCI 日本株女性活躍指数（セレクト）（配当込み）"
+            },
+            {
+                "ticker": "1653",
+                "index_name": "MSCIジャパンESGセレクト・リーダーズ指数（配当込み）"
+            },
+            {
+                "ticker": "2564",
+                "index_name": "MSCIジャパン・高配当セレクト25指数（配当込み）"
+            },
+            {
+                "ticker": "2636",
+                "index_name": "MSCI Japan Governance-Quality Index（配当込み）"
+            },
+            {
+                "ticker": "2643",
+                "index_name": "MSCI ジャパンカントリー指数（セレクト）（配当込み）"
+            },
+            {
+                "ticker": "2848",
+                "index_name": "MSCI Japan Climate Change Index（配当込み）"
+            },
+            {
+                "ticker": "2851",
+                "index_name": "MSCIジャパン700 SRIセレクト指数（配当込み）"
+            },
+            {
+                "ticker": "2250",
+                "index_name": "MSCIジャパン気候変動アクション指数（配当込み）"
+            },
+            {
+                "ticker": "234A",
+                "index_name": "MSCI Japan IMI High Free Cash Flow Yield 50 Select Index（配当込み）"
+            },
+            {
+                "ticker": "294A",
+                "index_name": "MSCIジャパン気候変動指数（セレクト）（配当込み）"
+            }
+        ]
+    },
+    {
+        "category": "外国株",
+        "etfs": [
+            {
+                "ticker": "1680",
+                "index_name": "MSCI-KOKUSAIインデックス"
+            },
+            {
+                "ticker": "1550",
+                "index_name": "MSCI-KOKUSAIインデックス"
+            },
+            {
+                "ticker": "2513",
+                "index_name": "MSCI-KOKUSAIインデックス"
+            },
+            {
+                "ticker": "2514",
+                "index_name": "MSCI-KOKUSAI指数（円ベース・為替ヘッジあり）"
+            },
+            {
+                "ticker": "1681",
+                "index_name": "MSCI エマージング・マーケット・インデックス"
+            },
+            {
+                "ticker": "2520",
+                "index_name": "MSCI エマージング・マーケット・インデックス"
+            },
+            {
+                "ticker": "1554",
+                "index_name": "MSCI ACWI ex Japanインデックス"
+            },
+            {
+                "ticker": "2559",
+                "index_name": "MSCI ACWIインデックス"
+            },
+            {
+                "ticker": "1657",
+                "index_name": "MSCI コクサイ指数（税引後配当込み、国内投信用、円建て）"
+            },
+            {
+                "ticker": "1658",
+                "index_name": "MSCI エマージング・マーケッツ IMI 指数（税引後配当込み、国内投信用、円建て）"
+            },
+            {
+                "ticker": "273A",
+                "index_name": "ＭＳＣＩ　サウジアラビア・インデックス（円換算ベース）"
+            }
+        ]
+    },
+    {
+        "category": "エンハンスト型",
+        "etfs": [
+            {
+                "ticker": "1490",
+                "index_name": "MSCIジャパンIMIカスタムロングショート戦略85%＋円キャッシュ15%指数"
+            }
+        ]
+    }
+]

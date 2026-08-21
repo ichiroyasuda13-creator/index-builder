@@ -6,6 +6,8 @@
     --accent-color: #38bdf8;
     --accent-glow: rgba(56, 189, 248, 0.2);
     --border-color: #334155;
+    --success-color: #4ade80;
+    --danger-color: #f87171;
 }
 
 * {
@@ -48,44 +50,85 @@ h1 {
     font-size: 1.2rem;
 }
 
-/* Header Actions */
 .header-actions {
     margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
 }
 
-.btn-export {
+.btn-export, .btn-refresh {
     display: inline-block;
-    background-color: var(--accent-color);
-    color: var(--bg-color);
+    background-color: var(--card-bg);
+    color: var(--accent-color);
     padding: 0.75rem 1.5rem;
+    border: 1px solid var(--accent-color);
     border-radius: 0.5rem;
     text-decoration: none;
     font-weight: 600;
-    transition: background-color 0.2s, transform 0.2s;
+    cursor: pointer;
+    transition: all 0.2s;
 }
 
-.btn-export:hover {
-    background-color: #0ea5e9;
-    transform: translateY(-2px);
+.btn-export:hover, .btn-refresh:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
 }
 
-/* Table Styles */
+.btn-refresh:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Tabs */
+.category-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.tab-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: all 0.2s;
+    font-size: 1rem;
+}
+
+.tab-btn:hover {
+    color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn.active {
+    color: var(--accent-color);
+    background-color: rgba(56, 189, 248, 0.1);
+}
+
+/* Table */
 .table-container {
     background-color: var(--card-bg);
     border: 1px solid var(--border-color);
     border-radius: 1rem;
     overflow-x: auto;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
     text-align: left;
+    white-space: nowrap;
 }
 
-th,
-td {
+th, td {
     padding: 1rem 1.5rem;
     border-bottom: 1px solid var(--border-color);
 }
@@ -118,17 +161,16 @@ tr:hover td {
     color: var(--text-primary);
 }
 
-@media (max-width: 640px) {
-    .container {
-        padding: 1rem;
-    }
+.text-right { text-align: right; }
+.font-mono { font-family: monospace; }
+.font-medium { font-weight: 500; }
+.text-xs { font-size: 0.75rem; }
+.text-secondary { color: var(--text-secondary); }
+.text-green { color: var(--success-color); }
+.text-red { color: var(--danger-color); }
 
-    h1 {
-        font-size: 2rem;
-    }
-
-    th,
-    td {
-        padding: 0.75rem 1rem;
-    }
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-secondary);
 }

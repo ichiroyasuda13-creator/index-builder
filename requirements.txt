@@ -1,5 +1,12 @@
-streamlit
-yfinance
-plotly
+playwright
 pandas
+requests
+beautifulsoup4
+lxml
+fastapi
+uvicorn
+yfinance
+openpyxl
 numpy
+streamlit
+plotly
